@@ -44,7 +44,10 @@
       "type": "prepared",
       "list": "cleric-spell",
       "cantrips": "@table(cleric, cantrips-known)",
-      "prepared": "@table(cleric, prepared-spells)"
+      "prepared": "@table(cleric, prepared-spells)",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "tables": {
       "channel-divinity": [

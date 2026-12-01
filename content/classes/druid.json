@@ -42,7 +42,10 @@
       "type": "prepared",
       "list": "druid-spell",
       "cantrips": "@table(druid, cantrips-known)",
-      "prepared": "@table(druid, prepared-spells)"
+      "prepared": "@table(druid, prepared-spells)",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "tables": {
       "wild-shape": [

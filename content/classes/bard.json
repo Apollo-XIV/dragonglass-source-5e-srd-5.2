@@ -72,10 +72,14 @@
     "spellcasting": {
       "ability": "cha",
       "progression": "full",
-      "type": "prepared",
+      "type": "known",
       "list": "bard-spell",
       "cantrips": "@table(bard, cantrips-known)",
-      "prepared": "@table(bard, prepared-spells)"
+      "known": "@table(bard, prepared-spells)",
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "bardic-die": [

@@ -69,7 +69,10 @@
       "progression": "half",
       "type": "prepared",
       "list": "ranger-spell",
-      "prepared": "@table(ranger, prepared-spells)"
+      "prepared": "@table(ranger, prepared-spells)",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "tables": {
       "favored-enemy": [

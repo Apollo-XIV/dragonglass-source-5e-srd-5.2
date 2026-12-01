@@ -27,10 +27,14 @@
     "spellcasting": {
       "ability": "cha",
       "progression": "full",
-      "type": "prepared",
+      "type": "known",
       "list": "sorcerer-spell",
       "cantrips": "@table(sorcerer, cantrips-known)",
-      "prepared": "@table(sorcerer, prepared-spells)"
+      "known": "@table(sorcerer, prepared-spells)",
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "sorcery-points": [

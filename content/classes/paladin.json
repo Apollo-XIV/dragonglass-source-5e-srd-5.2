@@ -52,7 +52,10 @@
       "progression": "half",
       "type": "prepared",
       "list": "paladin-spell",
-      "prepared": "@table(paladin, prepared-spells)"
+      "prepared": "@table(paladin, prepared-spells)",
+      "swap": {
+        "on": "long-rest"
+      }
     },
     "tables": {
       "channel-divinity": [

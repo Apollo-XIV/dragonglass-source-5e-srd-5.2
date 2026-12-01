@@ -37,10 +37,10 @@
     "spellcasting": {
       "ability": "cha",
       "progression": "pact",
-      "type": "prepared",
+      "type": "known",
       "list": "warlock-spell",
       "cantrips": "@table(warlock, cantrips-known)",
-      "prepared": "@table(warlock, prepared-spells)",
+      "known": "@table(warlock, prepared-spells)",
       "extra": [
         {
           "level": 11,
@@ -70,7 +70,11 @@
             9
           ]
         }
-      ]
+      ],
+      "swap": {
+        "on": "level-up",
+        "spells": 1
+      }
     },
     "tables": {
       "invocations": [

@@ -30,7 +30,9 @@
         "range": "90 feet",
         "attack": {
           "type": "melee-spell"
-        }
+        },
+        "damage": "4d12 + @spellcasting.mod",
+        "damageType": "force"
       }
     ]
   },
@@ -68,7 +70,12 @@
         },
         "damage": "6d12",
         "damageType": "radiant",
-        "heal": "4d12 + @spellcasting.mod"
+        "heal": "4d12 + @spellcasting.mod",
+        "scaling": {
+          "slot": {
+            "damage": "1d12"
+          }
+        }
       }
     ]
   },
@@ -106,7 +113,12 @@
           "ability": "dex"
         },
         "damage": "12d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },

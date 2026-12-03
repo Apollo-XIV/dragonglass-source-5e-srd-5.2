@@ -161,7 +161,12 @@
           "ability": "dex"
         },
         "damage": "3d10",
-        "damageType": "lightning"
+        "damageType": "lightning",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -233,7 +238,12 @@
           "ability": "dex"
         },
         "damage": "3d10",
-        "damageType": "slashing"
+        "damageType": "slashing",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -445,7 +455,12 @@
           "ability": "dex"
         },
         "damage": "8d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -655,7 +670,12 @@
           "ability": "dex"
         },
         "damage": "8d6",
-        "damageType": "lightning"
+        "damageType": "lightning",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -764,7 +784,12 @@
         "name": "Mass Healing Word",
         "activation": "bonus-action",
         "range": "60 feet",
-        "heal": "2d4 + @spellcasting.mod"
+        "heal": "2d4 + @spellcasting.mod",
+        "scaling": {
+          "slot": {
+            "heal": "1d4"
+          }
+        }
       }
     ]
   },
@@ -1182,7 +1207,12 @@
           "ability": "wis"
         },
         "damage": "3d8",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       },
       {
         "id": "cast-necrotic",
@@ -1335,7 +1365,12 @@
           "type": "melee-spell"
         },
         "damage": "3d6",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },

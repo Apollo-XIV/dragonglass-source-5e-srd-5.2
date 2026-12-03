@@ -39,7 +39,20 @@
           "ability": "dex"
         },
         "damage": "1d6",
-        "damageType": "acid"
+        "damageType": "acid",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d6"
+            },
+            "11": {
+              "damage": "3d6"
+            },
+            "17": {
+              "damage": "4d6"
+            }
+          }
+        }
       }
     ]
   },
@@ -84,7 +97,20 @@
           "type": "melee-spell"
         },
         "damage": "1d10",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d10"
+            },
+            "11": {
+              "damage": "3d10"
+            },
+            "17": {
+              "damage": "4d10"
+            }
+          }
+        }
       }
     ]
   },
@@ -263,7 +289,20 @@
           "type": "ranged-spell"
         },
         "damage": "1d10",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d10"
+            },
+            "11": {
+              "damage": "3d10"
+            },
+            "17": {
+              "damage": "4d10"
+            }
+          }
+        }
       }
     ]
   },
@@ -501,7 +540,20 @@
           "type": "ranged-spell"
         },
         "damage": "1d12",
-        "damageType": "poison"
+        "damageType": "poison",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d12"
+            },
+            "11": {
+              "damage": "3d12"
+            },
+            "17": {
+              "damage": "4d12"
+            }
+          }
+        }
       }
     ]
   },
@@ -576,7 +628,20 @@
           "type": "ranged-spell"
         },
         "damage": "1d8",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d8"
+            },
+            "11": {
+              "damage": "3d8"
+            },
+            "17": {
+              "damage": "4d8"
+            }
+          }
+        }
       }
     ]
   },
@@ -620,7 +685,20 @@
           "type": "ranged-spell"
         },
         "damage": "1d8",
-        "damageType": "cold"
+        "damageType": "cold",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d8"
+            },
+            "11": {
+              "damage": "3d8"
+            },
+            "17": {
+              "damage": "4d8"
+            }
+          }
+        }
       }
     ]
   },
@@ -694,7 +772,20 @@
           "ability": "dex"
         },
         "damage": "1d8",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d8"
+            },
+            "11": {
+              "damage": "3d8"
+            },
+            "17": {
+              "damage": "4d8"
+            }
+          }
+        }
       }
     ]
   },
@@ -734,7 +825,20 @@
         "activation": "bonus-action",
         "range": "Self",
         "damage": "1d8",
-        "damageType": "force"
+        "damageType": "force",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "1d10"
+            },
+            "11": {
+              "damage": "1d12"
+            },
+            "17": {
+              "damage": "2d6"
+            }
+          }
+        }
       }
     ]
   },
@@ -778,7 +882,20 @@
           "type": "melee-spell"
         },
         "damage": "1d8",
-        "damageType": "lightning"
+        "damageType": "lightning",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d8"
+            },
+            "11": {
+              "damage": "3d8"
+            },
+            "17": {
+              "damage": "4d8"
+            }
+          }
+        }
       }
     ]
   },
@@ -822,7 +939,20 @@
         },
         "damage": "1d8",
         "damageType": "acid",
-        "notes": "Also deals cold and fire and lightning and poison and psychic and thunder damage; see the description."
+        "notes": "Also deals cold and fire and lightning and poison and psychic and thunder damage; see the description.",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d8"
+            },
+            "11": {
+              "damage": "3d8"
+            },
+            "17": {
+              "damage": "4d8"
+            }
+          }
+        }
       }
     ]
   },
@@ -897,7 +1027,20 @@
           "type": "ranged-spell"
         },
         "damage": "1d8",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d8"
+            },
+            "11": {
+              "damage": "3d8"
+            },
+            "17": {
+              "damage": "4d8"
+            }
+          }
+        }
       }
     ]
   },
@@ -968,8 +1111,20 @@
         "name": "True Strike",
         "activation": "action",
         "range": "Self",
-        "damage": "1d6",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "1d6"
+            },
+            "11": {
+              "damage": "2d6"
+            },
+            "17": {
+              "damage": "3d6"
+            }
+          }
+        }
       }
     ]
   },
@@ -1012,7 +1167,20 @@
           "ability": "wis"
         },
         "damage": "1d6",
-        "damageType": "psychic"
+        "damageType": "psychic",
+        "scaling": {
+          "level": {
+            "5": {
+              "damage": "2d6"
+            },
+            "11": {
+              "damage": "3d6"
+            },
+            "17": {
+              "damage": "4d6"
+            }
+          }
+        }
       }
     ]
   }

@@ -109,7 +109,12 @@
           "ability": "con"
         },
         "damage": "8d8",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "slot": {
+            "damage": "2d8"
+          }
+        }
       }
     ]
   },
@@ -136,7 +141,22 @@
     "duration": "Concentration, up to 10 minutes",
     "concentration": true,
     "text": "You conjure a Medium spirit from the Feywild in an unoccupied space you can see within range. The spirit lasts for the duration, and it looks like a Fey creature of your choice. When the spirit appears, you can make one melee spell attack against a creature within 5 feet of it. On a hit, the target takes Psychic damage equal to 3d12 plus your spellcasting ability modifier, and the target has the Frightened condition until the start of your next turn, with both you and the spirit as the source of the fear.\n\nAs a Bonus Action on your later turns, you can teleport the spirit to an unoccupied space you can see within 30 feet of the space it left and make the attack against a creature within 5 feet of it.",
-    "higherLevels": "The damage increases by 1d12 for each spell slot level above 6."
+    "higherLevels": "The damage increases by 1d12 for each spell slot level above 6.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Conjure Fey",
+        "activation": "action",
+        "range": "60 feet",
+        "damage": "3d12 + @spellcasting.mod",
+        "damageType": "psychic",
+        "scaling": {
+          "slot": {
+            "damage": "1d12"
+          }
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:contingency",
@@ -221,7 +241,12 @@
           "ability": "dex"
         },
         "damage": "10d6 + 40",
-        "damageType": "force"
+        "damageType": "force",
+        "scaling": {
+          "slot": {
+            "damage": "3d6"
+          }
+        }
       }
     ]
   },
@@ -385,7 +410,12 @@
           "ability": "con"
         },
         "damage": "10d6",
-        "damageType": "cold"
+        "damageType": "cold",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -855,7 +885,12 @@
         },
         "damage": "10d6",
         "damageType": "cold",
-        "notes": "The spell also calls for a Constitution saving throw."
+        "notes": "The spell also calls for a Constitution saving throw.",
+        "scaling": {
+          "slot": {
+            "damage": "2d6"
+          }
+        }
       },
       {
         "id": "cast-cold-5d6",
@@ -867,7 +902,12 @@
         },
         "damage": "5d6",
         "damageType": "cold",
-        "notes": "The spell also calls for a Constitution saving throw."
+        "notes": "The spell also calls for a Constitution saving throw.",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -905,7 +945,12 @@
           "ability": "dex"
         },
         "damage": "7d8",
-        "damageType": "piercing"
+        "damageType": "piercing",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       },
       {
         "id": "cast-slashing",

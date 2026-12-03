@@ -171,7 +171,12 @@
           "ability": "con"
         },
         "damage": "8d8",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -379,7 +384,12 @@
           "ability": "wis"
         },
         "damage": "5d8",
-        "damageType": "force"
+        "damageType": "force",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -935,7 +945,12 @@
           "ability": "wis"
         },
         "damage": "4d10",
-        "damageType": "psychic"
+        "damageType": "psychic",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -1159,7 +1174,12 @@
           "ability": "dex"
         },
         "damage": "10d4",
-        "damageType": "acid"
+        "damageType": "acid",
+        "scaling": {
+          "slot": {
+            "damage": "2d4"
+          }
+        }
       },
       {
         "id": "cast-acid-5d4",
@@ -1212,7 +1232,12 @@
           "ability": "dex"
         },
         "damage": "5d8",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   }

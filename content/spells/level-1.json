@@ -185,7 +185,12 @@
           "ability": "dex"
         },
         "damage": "3d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -272,7 +277,12 @@
           "type": "ranged-spell"
         },
         "damage": "3d8",
-        "notes": "The damage type is chosen when the spell is cast."
+        "notes": "The damage type is chosen when the spell is cast.",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -460,7 +470,12 @@
         "name": "Cure Wounds",
         "activation": "action",
         "range": "Touch",
-        "heal": "2d8 + @spellcasting.mod"
+        "heal": "2d8 + @spellcasting.mod",
+        "scaling": {
+          "slot": {
+            "heal": "2d8"
+          }
+        }
       }
     ]
   },
@@ -634,7 +649,12 @@
           "ability": "wis"
         },
         "damage": "3d6",
-        "damageType": "psychic"
+        "damageType": "psychic",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -711,7 +731,12 @@
         "activation": "bonus-action",
         "range": "Self",
         "damage": "2d8",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -754,7 +779,12 @@
           "ability": "str"
         },
         "damage": "1d6",
-        "damageType": "piercing"
+        "damageType": "piercing",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -1131,7 +1161,12 @@
           "type": "ranged-spell"
         },
         "damage": "4d6",
-        "damageType": "radiant"
+        "damageType": "radiant",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -1171,7 +1206,12 @@
         "name": "Healing Word",
         "activation": "bonus-action",
         "range": "60 feet",
-        "heal": "2d4 + @spellcasting.mod"
+        "heal": "2d4 + @spellcasting.mod",
+        "scaling": {
+          "slot": {
+            "heal": "2d4"
+          }
+        }
       }
     ]
   },
@@ -1213,7 +1253,12 @@
           "ability": "dex"
         },
         "damage": "2d10",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -1422,7 +1467,12 @@
           "ability": "dex"
         },
         "damage": "2d6",
-        "damageType": "cold"
+        "damageType": "cold",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -1527,7 +1577,12 @@
           "ability": "con"
         },
         "damage": "2d10",
-        "damageType": "necrotic"
+        "damageType": "necrotic",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        }
       }
     ]
   },
@@ -1768,7 +1823,12 @@
           "type": "ranged-spell"
         },
         "damage": "2d8",
-        "damageType": "poison"
+        "damageType": "poison",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },
@@ -1849,7 +1909,12 @@
           "ability": "con"
         },
         "damage": "1d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "scaling": {
+          "slot": {
+            "damage": "1d6"
+          }
+        }
       }
     ]
   },
@@ -2059,7 +2124,12 @@
           "ability": "con"
         },
         "damage": "2d8",
-        "damageType": "thunder"
+        "damageType": "thunder",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        }
       }
     ]
   },

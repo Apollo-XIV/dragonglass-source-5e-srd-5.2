@@ -68,6 +68,16 @@
         "range": "30 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -111,6 +121,16 @@
         "range": "30 feet",
         "save": {
           "ability": "cha"
+        },
+        "targets": 3,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -144,7 +164,24 @@
     "duration": "Concentration, up to 1 minute",
     "concentration": true,
     "text": "You bless up to three creatures within range. Whenever a target makes an attack roll or a saving throw before the spell ends, the target adds 1d4 to the attack roll or save.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 1."
+    "higherLevels": "You can target one additional creature for each spell slot level above 1.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Bless",
+        "activation": "action",
+        "targets": 3,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:burning-hands",
@@ -234,6 +271,16 @@
         "range": "30 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -365,6 +412,16 @@
         "range": "60 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -1291,7 +1348,43 @@
     "duration": "Concentration, up to 1 minute",
     "concentration": true,
     "text": "A willing creature you touch is imbued with bravery. Until the spell ends, the creature is immune to the Frightened condition and gains Temporary Hit Points equal to your spellcasting ability modifier at the start of each of its turns.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 1."
+    "higherLevels": "You can target one additional creature for each spell slot level above 1.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "applies": "heroism",
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "id": "heroism",
+        "name": "Heroism",
+        "modifiers": [
+          {
+            "target": "conditionImmunities",
+            "op": "include",
+            "value": [
+              "frightened"
+            ]
+          }
+        ],
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:hex",
@@ -1372,6 +1465,16 @@
         "range": "30 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -1616,7 +1719,23 @@
     "components": "V, S, M (a grasshopper's hind leg)",
     "duration": "1 minute",
     "text": "You touch a willing creature. Once on each of its turns until the spell ends, that creature can jump up to 30 feet by spending 10 feet of movement.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 1."
+    "higherLevels": "You can target one additional creature for each spell slot level above 1.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:longstrider",
@@ -1648,7 +1767,41 @@
     "components": "V, S, M (a pinch of dirt)",
     "duration": "1 hour",
     "text": "You touch a creature. The target's Speed increases by 10 feet until the spell ends.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 1."
+    "higherLevels": "You can target one additional creature for each spell slot level above 1.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "applies": "longstrider",
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "id": "longstrider",
+        "name": "Longstrider",
+        "modifiers": [
+          {
+            "target": "speed.walk",
+            "op": "add",
+            "value": 10
+          }
+        ],
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:mage-armor",
@@ -1715,7 +1868,18 @@
         "activation": "action",
         "range": "120 feet",
         "damage": "1d4 + 1",
-        "damageType": "force"
+        "damageType": "force",
+        "count": 3,
+        "countNoun": "dart",
+        "scaling": {
+          "slot": {
+            "count": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       }
     ]
   },

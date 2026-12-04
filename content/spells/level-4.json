@@ -90,6 +90,16 @@
         "range": "30 feet",
         "save": {
           "ability": "cha"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -217,6 +227,16 @@
         "range": "30 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -702,7 +722,23 @@
     "components": "V, S, M (a leather strap)",
     "duration": "1 hour",
     "text": "You touch a willing creature. For the duration, the target's movement is unaffected by Difficult Terrain, and spells and other magical effects can neither reduce the target's Speed nor cause the target to have the Paralyzed or Restrained conditions. The target also has a Swim Speed equal to its Speed.\n\nIn addition, the target can spend 5 feet of movement to automatically escape from nonmagical restraints, such as manacles or a creature imposing the Grappled condition on it.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 4."
+    "higherLevels": "You can target one additional creature for each spell slot level above 4.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:giant-insect",
@@ -862,7 +898,16 @@
           "ability": "dex"
         },
         "damage": "2d10",
-        "damageType": "bludgeoning"
+        "damageType": "bludgeoning",
+        "scaling": {
+          "slot": {
+            "damage": "1d10"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       },
       {
         "id": "cast-cold",

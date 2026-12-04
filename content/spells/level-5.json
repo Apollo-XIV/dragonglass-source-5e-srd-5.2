@@ -303,6 +303,16 @@
         "range": "60 feet",
         "save": {
           "ability": "dex"
+        },
+        "damage": "8d8",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -710,6 +720,16 @@
         "range": "90 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]

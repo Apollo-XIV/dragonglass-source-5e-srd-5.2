@@ -25,7 +25,24 @@
     "components": "V, S, M (a drop of blood, a piece of flesh, and a pinch of bone dust)",
     "duration": "Instantaneous",
     "text": "Choose a pile of bones or a corpse of a Medium or Small Humanoid within range. The target becomes an Undead creature: a Skeleton if you chose bones or a Zombie if you chose a corpse.\n\nOn each of your turns, you can take a Bonus Action to mentally command any creature you made with this spell if the creature is within 60 feet of you (if you control multiple creatures, you can command any of them at the same time, issuing the same command to each one). You decide what action the creature will take and where it will move on its next turn, or you can issue a general command, such as to guard a chamber or corridor. If you issue no commands, the creature takes the Dodge action and moves only to avoid harm. Once given an order, the creature continues to follow it until its task is complete.\n\nThe creature is under your control for 24 hours, after which it stops obeying any command you've given it. To maintain control of the creature for another 24 hours, you must cast this spell on the creature again before the current 24-hour period ends. This use of the spell reasserts your control over up to four creatures you have animated with this spell rather than animating a new creature.",
-    "higherLevels": "You animate or reassert control over two additional Undead creatures for each spell slot level above 3. Each of the creatures must come from a different corpse or pile of bones."
+    "higherLevels": "You animate or reassert control over two additional Undead creatures for each spell slot level above 3. Each of the creatures must come from a different corpse or pile of bones.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Animate Dead",
+        "activation": "minute",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 2
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:beacon-of-hope",
@@ -492,7 +509,40 @@
     "duration": "Concentration, up to 10 minutes",
     "concentration": true,
     "text": "You touch a willing creature. For the duration, the target gains a Fly Speed of 60 feet and can hover. When the spell ends, the target falls if it is still aloft unless it can stop the fall.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 3."
+    "higherLevels": "You can target one additional creature for each spell slot level above 3.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "id": "fly",
+        "name": "Flying",
+        "modifiers": [
+          {
+            "target": "speed.fly",
+            "op": "set",
+            "value": 60
+          }
+        ],
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:gaseous-form",
@@ -522,7 +572,68 @@
     "duration": "Concentration, up to 1 hour",
     "concentration": true,
     "text": "A willing creature you touch shape-shifts, along with everything it's wearing and carrying, into a misty cloud for the duration. The spell ends on the target if it drops to 0 Hit Points or if it takes a Magic action to end the spell on itself.\n\nWhile in this form, the target's only method of movement is a Fly Speed of 10 feet, and it can hover. The target can enter and occupy the space of another creature. The target has Resistance to Bludgeoning, Piercing, and Slashing damage; it has Immunity to the Prone condition; and it has Advantage on Strength, Dexterity, and Constitution saving throws. The target can pass through narrow openings, but it treats liquids as though they were solid surfaces.\n\nThe target can't talk or manipulate objects, and any objects it was carrying or holding can't be dropped, used, or otherwise interacted with. Finally, the target can't attack or cast spells.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 3."
+    "higherLevels": "You can target one additional creature for each spell slot level above 3.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "id": "gaseous-form",
+        "name": "Gaseous Form",
+        "modifiers": [
+          {
+            "target": "resistances",
+            "op": "include",
+            "value": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ]
+          },
+          {
+            "target": "conditionImmunities",
+            "op": "include",
+            "value": [
+              "prone"
+            ]
+          },
+          {
+            "target": "saves.str",
+            "op": "advantage"
+          },
+          {
+            "target": "saves.dex",
+            "op": "advantage"
+          },
+          {
+            "target": "saves.con",
+            "op": "advantage"
+          },
+          {
+            "target": "speed.fly",
+            "op": "set",
+            "value": 10
+          }
+        ],
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:glyph-of-warding",
@@ -560,6 +671,16 @@
         "range": "Touch",
         "save": {
           "ability": "dex"
+        },
+        "damage": "5d8",
+        "scaling": {
+          "slot": {
+            "damage": "1d8"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]

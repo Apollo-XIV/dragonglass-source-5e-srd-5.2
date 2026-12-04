@@ -214,7 +214,26 @@
           "type": "ranged-spell"
         },
         "damage": "1d10",
-        "damageType": "force"
+        "damageType": "force",
+        "count": 1,
+        "countNoun": "beam",
+        "scaling": {
+          "level": {
+            "5": {
+              "count": 2
+            },
+            "11": {
+              "count": 3
+            },
+            "17": {
+              "count": 4
+            }
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       }
     ]
   },

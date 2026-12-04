@@ -36,7 +36,16 @@
           "type": "ranged-spell"
         },
         "damage": "4d4",
-        "damageType": "acid"
+        "damageType": "acid",
+        "scaling": {
+          "slot": {
+            "damage": "1d4"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       },
       {
         "id": "cast-acid-2d4",
@@ -47,7 +56,16 @@
           "type": "ranged-spell"
         },
         "damage": "2d4",
-        "damageType": "acid"
+        "damageType": "acid",
+        "scaling": {
+          "slot": {
+            "damage": "1d4"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       }
     ]
   },
@@ -306,6 +324,16 @@
         "range": "120 feet",
         "save": {
           "ability": "con"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -589,7 +617,24 @@
     "duration": "Concentration, up to 1 hour",
     "concentration": true,
     "text": "You touch a creature and choose Strength, Dexterity, Intelligence, Wisdom, or Charisma. For the duration, the target has Advantage on ability checks using the chosen ability.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 2. You can choose a different ability for each target."
+    "higherLevels": "You can target one additional creature for each spell slot level above 2. You can choose a different ability for each target.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "target": "one creature",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:enlarge-reduce",
@@ -1022,6 +1067,16 @@
         "range": "60 feet",
         "save": {
           "ability": "wis"
+        },
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
         }
       }
     ]
@@ -1056,7 +1111,23 @@
     "duration": "Concentration, up to 1 hour",
     "concentration": true,
     "text": "A creature you touch has the Invisible condition until the spell ends. The spell ends early immediately after the target makes an attack roll, deals damage, or casts a spell.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 2."
+    "higherLevels": "You can target one additional creature for each spell slot level above 2.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:knock",
@@ -1688,7 +1759,18 @@
           "type": "ranged-spell"
         },
         "damage": "2d6",
-        "damageType": "fire"
+        "damageType": "fire",
+        "count": 3,
+        "countNoun": "ray",
+        "scaling": {
+          "slot": {
+            "count": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
       }
     ]
   },
@@ -1874,7 +1956,24 @@
     "duration": "Concentration, up to 1 hour",
     "concentration": true,
     "text": "Until the spell ends, one willing creature you touch gains the ability to move up, down, and across vertical surfaces and along ceilings, while leaving its hands free. The target also gains a Climb Speed equal to its Speed.",
-    "higherLevels": "You can target one additional creature for each spell slot level above 2."
+    "higherLevels": "You can target one additional creature for each spell slot level above 2.",
+    "actions": [
+      {
+        "id": "cast",
+        "name": "Cast",
+        "activation": "action",
+        "targets": 1,
+        "scaling": {
+          "slot": {
+            "targets": 1
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:spike-growth",

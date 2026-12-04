@@ -528,7 +528,23 @@
     "components": "V, S",
     "duration": "Instantaneous",
     "text": "Choose a creature that you can see within range. Positive energy washes through the target, restoring 70 Hit Points. This spell also ends the Blinded, Deafened, and Poisoned conditions on the target.",
-    "higherLevels": "The healing increases by 10 for each spell slot level above 6."
+    "higherLevels": "The healing increases by 10 for each spell slot level above 6.",
+    "actions": [
+      {
+        "id": "cast",
+        "activation": "action",
+        "heal": "70",
+        "scaling": {
+          "slot": {
+            "heal": "10"
+          }
+        },
+        "provenance": {
+          "source": "llm:claude-sonnet-5-5",
+          "review": "auto"
+        }
+      }
+    ]
   },
   {
     "id": "srd24:spell:heroes-feast",

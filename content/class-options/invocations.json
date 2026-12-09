@@ -85,6 +85,7 @@
     },
     "modifiers": [
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 120,
@@ -721,6 +722,7 @@
     },
     "modifiers": [
       {
+        "key": "senses.truesight.base",
         "target": "senses.truesight",
         "op": "base",
         "value": 30

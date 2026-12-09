@@ -183,11 +183,13 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -260,6 +262,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -338,6 +341,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -416,6 +420,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -494,6 +499,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -572,6 +578,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -650,6 +657,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -728,6 +736,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -806,6 +815,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -884,6 +894,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -962,6 +973,7 @@
     "page": "XPHB 187",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -1008,6 +1020,7 @@
     "page": "XPHB 188",
     "modifiers": [
       {
+        "key": "hp.max.add",
         "target": "hp.max",
         "op": "add",
         "value": "@level",
@@ -1067,6 +1080,7 @@
         "duration": "10 minutes",
         "modifiers": [
           {
+            "key": "senses.tremorsense.add",
             "target": "senses.tremorsense",
             "op": "add",
             "value": 60
@@ -1112,16 +1126,19 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 120
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -1244,11 +1261,13 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -1306,6 +1325,7 @@
     ],
     "modifiers": [
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 120
@@ -1473,6 +1493,7 @@
     "page": "XPHB 189",
     "modifiers": [
       {
+        "key": "speed.walk.set",
         "target": "speed.walk",
         "op": "set",
         "value": 35,
@@ -1511,6 +1532,7 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 35
@@ -1588,6 +1610,7 @@
     "page": "XPHB 191",
     "modifiers": [
       {
+        "key": "saves.int.advantage",
         "target": "saves.int",
         "op": "advantage",
         "provenance": {
@@ -1596,6 +1619,7 @@
         }
       },
       {
+        "key": "saves.wis.advantage",
         "target": "saves.wis",
         "op": "advantage",
         "provenance": {
@@ -1604,6 +1628,7 @@
         }
       },
       {
+        "key": "saves.cha.advantage",
         "target": "saves.cha",
         "op": "advantage",
         "provenance": {
@@ -1667,11 +1692,13 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -1894,11 +1921,13 @@
         "duration": "10 minutes",
         "modifiers": [
           {
+            "key": "speed.walk.add",
             "target": "speed.walk",
             "op": "add",
             "value": 10
           },
           {
+            "key": "checks.str.advantage",
             "target": "checks.str",
             "op": "advantage"
           }
@@ -1964,6 +1993,7 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 35
@@ -2389,6 +2419,7 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
@@ -2483,6 +2514,7 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
@@ -2616,11 +2648,13 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 120
@@ -2703,11 +2737,13 @@
     ],
     "modifiers": [
       {
+        "key": "speed.walk.base",
         "target": "speed.walk",
         "op": "base",
         "value": 30
       },
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 60
@@ -2754,11 +2790,13 @@
     ],
     "modifiers": [
       {
+        "key": "senses.darkvision.base",
         "target": "senses.darkvision",
         "op": "base",
         "value": 120
       },
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -2861,6 +2899,7 @@
     ],
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -2963,6 +3002,7 @@
     ],
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [

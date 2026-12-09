@@ -6,16 +6,20 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:leather-armor",
         "item": "srd24:item:leather-armor"
       },
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd24:item:entertainers-pack",
         "item": "srd24:item:entertainers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 19
         }
@@ -44,6 +48,7 @@
     "text": "90 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 90
         }

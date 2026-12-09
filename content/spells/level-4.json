@@ -352,6 +352,7 @@
         "name": "Minor Elementals",
         "modifiers": [
           {
+            "key": "damage.all.add",
             "target": "damage.all",
             "op": "add",
             "value": "2d8",

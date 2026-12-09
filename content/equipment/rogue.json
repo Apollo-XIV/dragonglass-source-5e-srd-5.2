@@ -6,31 +6,40 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:leather-armor",
         "item": "srd24:item:leather-armor"
       },
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd24:item:shortsword",
         "item": "srd24:item:shortsword"
       },
       {
+        "key": "srd24:item:shortbow",
         "item": "srd24:item:shortbow"
       },
       {
+        "key": "srd24:item:arrows-20",
         "item": "srd24:item:arrows-20"
       },
       {
+        "key": "srd24:item:quiver",
         "item": "srd24:item:quiver"
       },
       {
+        "key": "srd24:item:thieves-tools",
         "item": "srd24:item:thieves-tools"
       },
       {
+        "key": "srd24:item:burglars-pack",
         "item": "srd24:item:burglars-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 8
         }
@@ -45,6 +54,7 @@
     "text": "100 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 100
         }

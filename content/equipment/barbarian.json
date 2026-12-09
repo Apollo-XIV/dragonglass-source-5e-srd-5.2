@@ -6,16 +6,20 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:greataxe",
         "item": "srd24:item:greataxe"
       },
       {
+        "key": "srd24:item:handaxe",
         "item": "srd24:item:handaxe",
         "quantity": 4
       },
       {
+        "key": "srd24:item:explorers-pack",
         "item": "srd24:item:explorers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 15
         }
@@ -30,6 +34,7 @@
     "text": "75 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 75
         }

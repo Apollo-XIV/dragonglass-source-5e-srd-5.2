@@ -86,6 +86,7 @@
         "duration": "1 hour",
         "modifiers": [
           {
+            "key": "saves.all.advantage",
             "target": "saves.all",
             "op": "advantage",
             "when": {
@@ -269,6 +270,7 @@
     "text": "A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic.",
     "modifiers": [
       {
+        "key": "skills.arcana.add",
         "target": "skills.arcana",
         "op": "add",
         "value": 5,
@@ -281,6 +283,7 @@
         }
       },
       {
+        "key": "skills.history.add",
         "target": "skills.history",
         "op": "add",
         "value": 5,
@@ -293,6 +296,7 @@
         }
       },
       {
+        "key": "skills.nature.add",
         "target": "skills.nature",
         "op": "add",
         "value": 5,
@@ -305,6 +309,7 @@
         }
       },
       {
+        "key": "skills.religion.add",
         "target": "skills.religion",
         "op": "add",
         "value": 5,
@@ -1154,6 +1159,7 @@
     "text": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
     "modifiers": [
       {
+        "key": "skills.survival.add",
         "target": "skills.survival",
         "op": "add",
         "value": 5,
@@ -1345,6 +1351,7 @@
     "text": "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.",
     "modifiers": [
       {
+        "key": "checks.str.add",
         "target": "checks.str",
         "op": "add",
         "value": 4,

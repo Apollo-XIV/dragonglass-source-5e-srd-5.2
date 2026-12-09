@@ -23,6 +23,7 @@
     "text": "Trained for battle, you gain proficiency with Martial weapons and training with Heavy armor.",
     "modifiers": [
       {
+        "key": "proficiencies.weapon.include",
         "target": "proficiencies.weapon",
         "op": "include",
         "value": [
@@ -34,6 +35,7 @@
         }
       },
       {
+        "key": "proficiencies.armor.include",
         "target": "proficiencies.armor",
         "op": "include",
         "value": [

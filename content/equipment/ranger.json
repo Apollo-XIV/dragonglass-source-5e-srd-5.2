@@ -6,30 +6,39 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:studded-leather-armor",
         "item": "srd24:item:studded-leather-armor"
       },
       {
+        "key": "srd24:item:scimitar",
         "item": "srd24:item:scimitar"
       },
       {
+        "key": "srd24:item:shortsword",
         "item": "srd24:item:shortsword"
       },
       {
+        "key": "srd24:item:longbow",
         "item": "srd24:item:longbow"
       },
       {
+        "key": "srd24:item:arrows-20",
         "item": "srd24:item:arrows-20"
       },
       {
+        "key": "srd24:item:quiver",
         "item": "srd24:item:quiver"
       },
       {
+        "key": "srd24:item:sprig-of-mistletoe",
         "item": "srd24:item:sprig-of-mistletoe"
       },
       {
+        "key": "srd24:item:explorers-pack",
         "item": "srd24:item:explorers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 7
         }
@@ -44,6 +53,7 @@
     "text": "150 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 150
         }

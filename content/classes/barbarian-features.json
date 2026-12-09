@@ -52,6 +52,7 @@
         "duration": "10 minutes",
         "modifiers": [
           {
+            "key": "damage.melee.add",
             "target": "damage.melee",
             "op": "add",
             "value": "@table(barbarian, rage-damage)",
@@ -61,6 +62,7 @@
             }
           },
           {
+            "key": "resistances.include",
             "target": "resistances",
             "op": "include",
             "value": [
@@ -70,10 +72,12 @@
             ]
           },
           {
+            "key": "checks.str.advantage",
             "target": "checks.str",
             "op": "advantage"
           },
           {
+            "key": "saves.str.advantage",
             "target": "saves.str",
             "op": "advantage"
           }
@@ -97,6 +101,7 @@
     "text": "While you aren't wearing any armor, your base Armor Class equals 10 plus your Dexterity and Constitution modifiers. You can use a Shield and still gain this benefit.",
     "modifiers": [
       {
+        "key": "ac.base",
         "target": "ac",
         "op": "base",
         "value": "10 + @abilities.dex.mod + @abilities.con.mod",
@@ -131,6 +136,7 @@
     "text": "You gain an uncanny sense of when things aren't as they should be, giving you an edge when you dodge perils. You have Advantage on Dexterity saving throws unless you have the Incapacitated condition.",
     "modifiers": [
       {
+        "key": "saves.dex.advantage",
         "target": "saves.dex",
         "op": "advantage",
         "when": {
@@ -200,6 +206,7 @@
     "text": "Your speed increases by 10 feet while you aren't wearing Heavy armor.",
     "modifiers": [
       {
+        "key": "speed.walk.add",
         "target": "speed.walk",
         "op": "add",
         "value": 10,
@@ -226,6 +233,7 @@
     "text": "Your instincts are so honed that you have Advantage on Initiative rolls.",
     "modifiers": [
       {
+        "key": "initiative.advantage",
         "target": "initiative",
         "op": "advantage",
         "provenance": {

@@ -6,23 +6,29 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:book#book-(prayers)",
         "item": "srd24:item:book",
         "name": "Book (Prayers)"
       },
       {
+        "key": "srd24:item:calligraphers-supplies",
         "item": "srd24:item:calligraphers-supplies"
       },
       {
+        "key": "srd24:item:holy-symbol",
         "item": "srd24:item:holy-symbol"
       },
       {
+        "key": "srd24:item:parchment",
         "item": "srd24:item:parchment",
         "quantity": 10
       },
       {
+        "key": "srd24:item:robe",
         "item": "srd24:item:robe"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 8
         }
@@ -37,6 +43,7 @@
     "text": "50 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 50
         }

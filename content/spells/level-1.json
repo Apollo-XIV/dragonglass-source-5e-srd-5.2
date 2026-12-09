@@ -1372,6 +1372,7 @@
         "name": "Heroism",
         "modifiers": [
           {
+            "key": "conditionImmunities.include",
             "target": "conditionImmunities",
             "op": "include",
             "value": [
@@ -1791,6 +1792,7 @@
         "name": "Longstrider",
         "modifiers": [
           {
+            "key": "speed.walk.add",
             "target": "speed.walk",
             "op": "add",
             "value": 10

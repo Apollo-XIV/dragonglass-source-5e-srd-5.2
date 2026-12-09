@@ -688,14 +688,17 @@
         "name": "Enlarged",
         "modifiers": [
           {
+            "key": "checks.str.advantage",
             "target": "checks.str",
             "op": "advantage"
           },
           {
+            "key": "saves.str.advantage",
             "target": "saves.str",
             "op": "advantage"
           },
           {
+            "key": "damage.all.add",
             "target": "damage.all",
             "op": "add",
             "value": "1d4",

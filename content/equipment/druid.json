@@ -6,24 +6,31 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:leather-armor",
         "item": "srd24:item:leather-armor"
       },
       {
+        "key": "srd24:item:shield",
         "item": "srd24:item:shield"
       },
       {
+        "key": "srd24:item:sickle",
         "item": "srd24:item:sickle"
       },
       {
+        "key": "srd24:item:druidic-focus",
         "item": "srd24:item:druidic-focus"
       },
       {
+        "key": "srd24:item:explorers-pack",
         "item": "srd24:item:explorers-pack"
       },
       {
+        "key": "srd24:item:herbalism-kit",
         "item": "srd24:item:herbalism-kit"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 9
         }
@@ -38,6 +45,7 @@
     "text": "50 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 50
         }

@@ -148,16 +148,19 @@
         ],
         "modifiers": [
           {
+            "key": "saves.wis.proficiency",
             "target": "saves.wis",
             "op": "proficiency",
             "value": "proficient"
           },
           {
+            "key": "saves.cha.proficiency",
             "target": "saves.cha",
             "op": "proficiency",
             "value": "proficient"
           },
           {
+            "key": "proficiencies.armor.include",
             "target": "proficiencies.armor",
             "op": "include",
             "value": [
@@ -168,6 +171,7 @@
             ]
           },
           {
+            "key": "proficiencies.weapon.include",
             "target": "proficiencies.weapon",
             "op": "include",
             "value": [

@@ -11,6 +11,7 @@
     "text": "Stay on your feet in a tricky situation, or perform an acrobatic stunt.",
     "modifiers": [
       {
+        "key": "skills.acrobatics.proficiency",
         "target": "skills.acrobatics",
         "op": "proficiency",
         "value": "proficient"
@@ -30,6 +31,7 @@
     "text": "Calm or train an animal, or get an animal to behave in a certain way.",
     "modifiers": [
       {
+        "key": "skills.animal-handling.proficiency",
         "target": "skills.animal-handling",
         "op": "proficiency",
         "value": "proficient"
@@ -49,6 +51,7 @@
     "text": "Recall lore about spells, magic items, and the planes of existence.",
     "modifiers": [
       {
+        "key": "skills.arcana.proficiency",
         "target": "skills.arcana",
         "op": "proficiency",
         "value": "proficient"
@@ -68,6 +71,7 @@
     "text": "Jump farther than normal, stay afloat in rough water, or break something.",
     "modifiers": [
       {
+        "key": "skills.athletics.proficiency",
         "target": "skills.athletics",
         "op": "proficiency",
         "value": "proficient"
@@ -87,6 +91,7 @@
     "text": "Tell a convincing lie, or wear a disguise convincingly.",
     "modifiers": [
       {
+        "key": "skills.deception.proficiency",
         "target": "skills.deception",
         "op": "proficiency",
         "value": "proficient"
@@ -106,6 +111,7 @@
     "text": "Recall lore about historical events, people, nations, and cultures.",
     "modifiers": [
       {
+        "key": "skills.history.proficiency",
         "target": "skills.history",
         "op": "proficiency",
         "value": "proficient"
@@ -125,6 +131,7 @@
     "text": "Discern a person's mood and intentions.",
     "modifiers": [
       {
+        "key": "skills.insight.proficiency",
         "target": "skills.insight",
         "op": "proficiency",
         "value": "proficient"
@@ -144,6 +151,7 @@
     "text": "Awe or threaten someone into doing what you want.",
     "modifiers": [
       {
+        "key": "skills.intimidation.proficiency",
         "target": "skills.intimidation",
         "op": "proficiency",
         "value": "proficient"
@@ -163,6 +171,7 @@
     "text": "Find obscure information in books, or deduce how something works.",
     "modifiers": [
       {
+        "key": "skills.investigation.proficiency",
         "target": "skills.investigation",
         "op": "proficiency",
         "value": "proficient"
@@ -182,6 +191,7 @@
     "text": "Diagnose an illness, or determine what killed the recently slain.",
     "modifiers": [
       {
+        "key": "skills.medicine.proficiency",
         "target": "skills.medicine",
         "op": "proficiency",
         "value": "proficient"
@@ -201,6 +211,7 @@
     "text": "Recall lore about terrain, plants, animals, and weather.",
     "modifiers": [
       {
+        "key": "skills.nature.proficiency",
         "target": "skills.nature",
         "op": "proficiency",
         "value": "proficient"
@@ -220,6 +231,7 @@
     "text": "Using a combination of senses, notice something that's easy to miss.",
     "modifiers": [
       {
+        "key": "skills.perception.proficiency",
         "target": "skills.perception",
         "op": "proficiency",
         "value": "proficient"
@@ -239,6 +251,7 @@
     "text": "Act, tell a story, perform music, or dance.",
     "modifiers": [
       {
+        "key": "skills.performance.proficiency",
         "target": "skills.performance",
         "op": "proficiency",
         "value": "proficient"
@@ -258,6 +271,7 @@
     "text": "Honestly and graciously convince someone of something.",
     "modifiers": [
       {
+        "key": "skills.persuasion.proficiency",
         "target": "skills.persuasion",
         "op": "proficiency",
         "value": "proficient"
@@ -277,6 +291,7 @@
     "text": "Recall lore about gods, religious rituals, and holy symbols.",
     "modifiers": [
       {
+        "key": "skills.religion.proficiency",
         "target": "skills.religion",
         "op": "proficiency",
         "value": "proficient"
@@ -296,6 +311,7 @@
     "text": "Pick a pocket, conceal a handheld object, or perform legerdemain.",
     "modifiers": [
       {
+        "key": "skills.sleight-of-hand.proficiency",
         "target": "skills.sleight-of-hand",
         "op": "proficiency",
         "value": "proficient"
@@ -315,6 +331,7 @@
     "text": "Escape notice by moving quietly and hiding behind things.",
     "modifiers": [
       {
+        "key": "skills.stealth.proficiency",
         "target": "skills.stealth",
         "op": "proficiency",
         "value": "proficient"
@@ -334,6 +351,7 @@
     "text": "Follow tracks, forage, find a trail, or avoid natural hazards.",
     "modifiers": [
       {
+        "key": "skills.survival.proficiency",
         "target": "skills.survival",
         "op": "proficiency",
         "value": "proficient"

@@ -119,6 +119,7 @@
     "text": "Your Speed increases by 10 feet while you aren't wearing Heavy armor. You also have a Climb Speed and a Swim Speed equal to your Speed.",
     "modifiers": [
       {
+        "key": "speed.walk.add",
         "target": "speed.walk",
         "op": "add",
         "value": 10,
@@ -251,6 +252,7 @@
     "text": "You have Advantage on attack rolls against the creature currently marked by your Hunter's Mark.",
     "modifiers": [
       {
+        "key": "attacks.all.advantage",
         "target": "attacks.all",
         "op": "advantage",
         "when": {
@@ -275,6 +277,7 @@
     "text": "Your connection to the forces of nature grants you Blindsight with a range of 30 feet.",
     "modifiers": [
       {
+        "key": "senses.blindsight.base",
         "target": "senses.blindsight",
         "op": "base",
         "value": 30,

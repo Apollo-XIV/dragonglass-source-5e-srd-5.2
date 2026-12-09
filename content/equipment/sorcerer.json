@@ -6,19 +6,24 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:spear",
         "item": "srd24:item:spear"
       },
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd24:item:crystal",
         "item": "srd24:item:crystal"
       },
       {
+        "key": "srd24:item:dungeoneers-pack",
         "item": "srd24:item:dungeoneers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 28
         }
@@ -33,6 +38,7 @@
     "text": "50 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 50
         }

@@ -532,6 +532,7 @@
         "name": "Flying",
         "modifiers": [
           {
+            "key": "speed.fly.set",
             "target": "speed.fly",
             "op": "set",
             "value": 60
@@ -595,6 +596,7 @@
         "name": "Gaseous Form",
         "modifiers": [
           {
+            "key": "resistances.include",
             "target": "resistances",
             "op": "include",
             "value": [
@@ -604,6 +606,7 @@
             ]
           },
           {
+            "key": "conditionImmunities.include",
             "target": "conditionImmunities",
             "op": "include",
             "value": [
@@ -611,18 +614,22 @@
             ]
           },
           {
+            "key": "saves.str.advantage",
             "target": "saves.str",
             "op": "advantage"
           },
           {
+            "key": "saves.dex.advantage",
             "target": "saves.dex",
             "op": "advantage"
           },
           {
+            "key": "saves.con.advantage",
             "target": "saves.con",
             "op": "advantage"
           },
           {
+            "key": "speed.fly.set",
             "target": "speed.fly",
             "op": "set",
             "value": 10

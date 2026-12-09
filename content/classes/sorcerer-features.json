@@ -59,6 +59,7 @@
         "duration": "1 minute",
         "modifiers": [
           {
+            "key": "spellcasting.sorcerer.dc.add",
             "target": "spellcasting.sorcerer.dc",
             "op": "add",
             "value": 1

@@ -70,6 +70,7 @@
     "text": "The magic in your body manifests physical traits of your draconic gift. Your Hit Point maximum increases by 3, and it increases by 1 whenever you gain another Sorcerer level.\n\nParts of you are also covered by dragon-like scales. While you aren't wearing armor, your base Armor Class equals 10 plus your Dexterity and Charisma modifiers.",
     "modifiers": [
       {
+        "key": "ac.base",
         "target": "ac",
         "op": "base",
         "value": "10 + @abilities.dex.mod + @abilities.cha.mod",
@@ -80,6 +81,7 @@
         }
       },
       {
+        "key": "hp.max.add",
         "target": "hp.max",
         "op": "add",
         "value": "@level(sorcerer)",
@@ -164,6 +166,7 @@
         "duration": "1 hour",
         "modifiers": [
           {
+            "key": "speed.fly.base",
             "target": "speed.fly",
             "op": "base",
             "value": 60

@@ -8,7 +8,8 @@ Add this repository as a source in the dragonglass plugin settings, pinned to a 
 
 ## Layout
 
-- `source.json` — the source's id (`srd24`), name and sourcebook.
+- `dragonglass.json` — the manifest: the source's id (`srd24`), name, sourcebook and shipped patches.
+  The plugin finds the source by it.
 - `content/` — every `.json` file is one or an array of elements. `content/sourcebook.json`
   holds the licence and attribution the plugin displays.
 

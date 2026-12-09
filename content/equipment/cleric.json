@@ -6,21 +6,27 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:chain-shirt",
         "item": "srd24:item:chain-shirt"
       },
       {
+        "key": "srd24:item:shield",
         "item": "srd24:item:shield"
       },
       {
+        "key": "srd24:item:mace",
         "item": "srd24:item:mace"
       },
       {
+        "key": "srd24:item:holy-symbol",
         "item": "srd24:item:holy-symbol"
       },
       {
+        "key": "srd24:item:priests-pack",
         "item": "srd24:item:priests-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 70
         }
@@ -35,6 +41,7 @@
     "text": "110 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 110
         }

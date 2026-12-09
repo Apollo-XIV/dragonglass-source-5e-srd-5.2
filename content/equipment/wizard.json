@@ -6,22 +6,28 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd24:item:quarterstaff",
         "item": "srd24:item:quarterstaff"
       },
       {
+        "key": "srd24:item:robe",
         "item": "srd24:item:robe"
       },
       {
+        "key": "srd24:item:spellbook",
         "item": "srd24:item:spellbook"
       },
       {
+        "key": "srd24:item:scholars-pack",
         "item": "srd24:item:scholars-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 5
         }
@@ -36,6 +42,7 @@
     "text": "55 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 55
         }

@@ -6,23 +6,29 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd24:item:thieves-tools",
         "item": "srd24:item:thieves-tools"
       },
       {
+        "key": "srd24:item:crowbar",
         "item": "srd24:item:crowbar"
       },
       {
+        "key": "srd24:item:pouch",
         "item": "srd24:item:pouch",
         "quantity": 2
       },
       {
+        "key": "srd24:item:travelers-clothes",
         "item": "srd24:item:travelers-clothes"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 16
         }
@@ -37,6 +43,7 @@
     "text": "50 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 50
         }

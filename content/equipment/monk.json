@@ -6,16 +6,20 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:spear",
         "item": "srd24:item:spear"
       },
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 5
       },
       {
+        "key": "srd24:item:explorers-pack",
         "item": "srd24:item:explorers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 11
         }
@@ -54,6 +58,7 @@
     "text": "50 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 50
         }

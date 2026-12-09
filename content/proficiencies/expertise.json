@@ -17,6 +17,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.acrobatics.proficiency",
         "target": "skills.acrobatics",
         "op": "proficiency",
         "value": "expertise"
@@ -41,6 +42,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.animal-handling.proficiency",
         "target": "skills.animal-handling",
         "op": "proficiency",
         "value": "expertise"
@@ -65,6 +67,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.arcana.proficiency",
         "target": "skills.arcana",
         "op": "proficiency",
         "value": "expertise"
@@ -89,6 +92,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.athletics.proficiency",
         "target": "skills.athletics",
         "op": "proficiency",
         "value": "expertise"
@@ -113,6 +117,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.deception.proficiency",
         "target": "skills.deception",
         "op": "proficiency",
         "value": "expertise"
@@ -137,6 +142,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.history.proficiency",
         "target": "skills.history",
         "op": "proficiency",
         "value": "expertise"
@@ -161,6 +167,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.insight.proficiency",
         "target": "skills.insight",
         "op": "proficiency",
         "value": "expertise"
@@ -185,6 +192,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.intimidation.proficiency",
         "target": "skills.intimidation",
         "op": "proficiency",
         "value": "expertise"
@@ -209,6 +217,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.investigation.proficiency",
         "target": "skills.investigation",
         "op": "proficiency",
         "value": "expertise"
@@ -233,6 +242,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.medicine.proficiency",
         "target": "skills.medicine",
         "op": "proficiency",
         "value": "expertise"
@@ -257,6 +267,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.nature.proficiency",
         "target": "skills.nature",
         "op": "proficiency",
         "value": "expertise"
@@ -281,6 +292,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.perception.proficiency",
         "target": "skills.perception",
         "op": "proficiency",
         "value": "expertise"
@@ -305,6 +317,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.performance.proficiency",
         "target": "skills.performance",
         "op": "proficiency",
         "value": "expertise"
@@ -329,6 +342,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.persuasion.proficiency",
         "target": "skills.persuasion",
         "op": "proficiency",
         "value": "expertise"
@@ -353,6 +367,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.religion.proficiency",
         "target": "skills.religion",
         "op": "proficiency",
         "value": "expertise"
@@ -377,6 +392,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.sleight-of-hand.proficiency",
         "target": "skills.sleight-of-hand",
         "op": "proficiency",
         "value": "expertise"
@@ -401,6 +417,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.stealth.proficiency",
         "target": "skills.stealth",
         "op": "proficiency",
         "value": "expertise"
@@ -425,6 +442,7 @@
     },
     "modifiers": [
       {
+        "key": "skills.survival.proficiency",
         "target": "skills.survival",
         "op": "proficiency",
         "value": "expertise"
@@ -449,6 +467,7 @@
     },
     "modifiers": [
       {
+        "key": "proficiencies.tool-expertise.include",
         "target": "proficiencies.tool-expertise",
         "op": "include",
         "value": [

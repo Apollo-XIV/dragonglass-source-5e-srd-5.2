@@ -6,6 +6,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -21,6 +22,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -36,6 +38,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -51,6 +54,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -66,6 +70,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -81,6 +86,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -96,6 +102,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -111,6 +118,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -126,6 +134,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -141,6 +150,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -156,6 +166,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -171,6 +182,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [
@@ -186,6 +198,7 @@
     "source": "srd24",
     "modifiers": [
       {
+        "key": "resistances.include",
         "target": "resistances",
         "op": "include",
         "value": [

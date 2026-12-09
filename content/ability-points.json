@@ -7,6 +7,7 @@
     "ability": "str",
     "modifiers": [
       {
+        "key": "abilities.str.score.add",
         "target": "abilities.str.score",
         "op": "add",
         "value": 1
@@ -21,6 +22,7 @@
     "ability": "dex",
     "modifiers": [
       {
+        "key": "abilities.dex.score.add",
         "target": "abilities.dex.score",
         "op": "add",
         "value": 1
@@ -35,6 +37,7 @@
     "ability": "con",
     "modifiers": [
       {
+        "key": "abilities.con.score.add",
         "target": "abilities.con.score",
         "op": "add",
         "value": 1
@@ -49,6 +52,7 @@
     "ability": "int",
     "modifiers": [
       {
+        "key": "abilities.int.score.add",
         "target": "abilities.int.score",
         "op": "add",
         "value": 1
@@ -63,6 +67,7 @@
     "ability": "wis",
     "modifiers": [
       {
+        "key": "abilities.wis.score.add",
         "target": "abilities.wis.score",
         "op": "add",
         "value": 1
@@ -77,6 +82,7 @@
     "ability": "cha",
     "modifiers": [
       {
+        "key": "abilities.cha.score.add",
         "target": "abilities.cha.score",
         "op": "add",
         "value": 1

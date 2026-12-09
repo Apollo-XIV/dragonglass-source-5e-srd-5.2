@@ -68,6 +68,7 @@
     },
     "modifiers": [
       {
+        "key": "attacks.ranged.add",
         "target": "attacks.ranged",
         "op": "add",
         "value": 2,
@@ -383,6 +384,7 @@
     ],
     "modifiers": [
       {
+        "key": "senses.truesight.base",
         "target": "senses.truesight",
         "op": "base",
         "value": 60
@@ -406,6 +408,7 @@
     },
     "modifiers": [
       {
+        "key": "ac.add",
         "target": "ac",
         "op": "add",
         "value": 1,
@@ -477,6 +480,7 @@
     ],
     "modifiers": [
       {
+        "key": "attacks.all.advantage",
         "target": "attacks.all",
         "op": "advantage",
         "when": {

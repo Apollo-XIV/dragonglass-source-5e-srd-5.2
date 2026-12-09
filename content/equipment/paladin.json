@@ -6,25 +6,32 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:chain-mail",
         "item": "srd24:item:chain-mail"
       },
       {
+        "key": "srd24:item:shield",
         "item": "srd24:item:shield"
       },
       {
+        "key": "srd24:item:longsword",
         "item": "srd24:item:longsword"
       },
       {
+        "key": "srd24:item:javelin",
         "item": "srd24:item:javelin",
         "quantity": 6
       },
       {
+        "key": "srd24:item:holy-symbol",
         "item": "srd24:item:holy-symbol"
       },
       {
+        "key": "srd24:item:priests-pack",
         "item": "srd24:item:priests-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 9
         }
@@ -39,6 +46,7 @@
     "text": "150 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 150
         }

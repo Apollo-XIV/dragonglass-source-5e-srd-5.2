@@ -6,25 +6,32 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:leather-armor",
         "item": "srd24:item:leather-armor"
       },
       {
+        "key": "srd24:item:sickle",
         "item": "srd24:item:sickle"
       },
       {
+        "key": "srd24:item:dagger",
         "item": "srd24:item:dagger",
         "quantity": 2
       },
       {
+        "key": "srd24:item:orb",
         "item": "srd24:item:orb"
       },
       {
+        "key": "srd24:item:book",
         "item": "srd24:item:book"
       },
       {
+        "key": "srd24:item:scholars-pack",
         "item": "srd24:item:scholars-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 15
         }
@@ -39,6 +46,7 @@
     "text": "100 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 100
         }

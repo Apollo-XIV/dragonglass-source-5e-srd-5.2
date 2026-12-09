@@ -6,22 +6,28 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:chain-mail",
         "item": "srd24:item:chain-mail"
       },
       {
+        "key": "srd24:item:greatsword",
         "item": "srd24:item:greatsword"
       },
       {
+        "key": "srd24:item:flail",
         "item": "srd24:item:flail"
       },
       {
+        "key": "srd24:item:javelin",
         "item": "srd24:item:javelin",
         "quantity": 8
       },
       {
+        "key": "srd24:item:dungeoneers-pack",
         "item": "srd24:item:dungeoneers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 4
         }
@@ -35,27 +41,35 @@
     "source": "srd24",
     "equipment": [
       {
+        "key": "srd24:item:studded-leather-armor",
         "item": "srd24:item:studded-leather-armor"
       },
       {
+        "key": "srd24:item:scimitar",
         "item": "srd24:item:scimitar"
       },
       {
+        "key": "srd24:item:shortsword",
         "item": "srd24:item:shortsword"
       },
       {
+        "key": "srd24:item:longbow",
         "item": "srd24:item:longbow"
       },
       {
+        "key": "srd24:item:arrows-20",
         "item": "srd24:item:arrows-20"
       },
       {
+        "key": "srd24:item:quiver",
         "item": "srd24:item:quiver"
       },
       {
+        "key": "srd24:item:dungeoneers-pack",
         "item": "srd24:item:dungeoneers-pack"
       },
       {
+        "key": "currency",
         "currency": {
           "gp": 11
         }
@@ -70,6 +84,7 @@
     "text": "155 GP",
     "equipment": [
       {
+        "key": "gold",
         "gold": {
           "multiplier": 155
         }

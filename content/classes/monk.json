@@ -98,73 +98,75 @@
         30
       ]
     },
-    "levels": {
-      "1": {
-        "choices": [
-          {
-            "id": "srd24:monk:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:monk:kit",
-                "srd24:monk:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Spear, 5 Daggers, Artisan's Tools or Musical Instrument chosen for the tool proficiency above, Explorer's Pack, and 11 GP; or (B) 50 GP"
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:monk:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:monk:kit",
+              "srd24:monk:gold"
+            ]
           },
-          {
-            "id": "srd24:class:monk:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:acrobatics",
-                "srd24:skill:athletics",
-                "srd24:skill:history",
-                "srd24:skill:insight",
-                "srd24:skill:religion",
-                "srd24:skill:stealth"
-              ]
-            }
-          },
-          {
-            "id": "srd24:class:monk:tool",
-            "name": "Tool Proficiency",
-            "count": 1,
-            "from": {
-              "kind": "tool",
-              "tags": [
-                "artisans-tools",
-                "musical-instrument"
-              ]
-            },
-            "text": "Choose one type of Artisan's Tools or Musical Instrument"
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "light"
+          "text": "*Choose A or B:* (A) Spear, 5 Daggers, Artisan's Tools or Musical Instrument chosen for the tool proficiency above, Explorer's Pack, and 11 GP; or (B) 50 GP"
+        },
+        {
+          "id": "srd24:class:monk:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:acrobatics",
+              "srd24:skill:athletics",
+              "srd24:skill:history",
+              "srd24:skill:insight",
+              "srd24:skill:religion",
+              "srd24:skill:stealth"
             ]
           }
-        ],
+        },
+        {
+          "id": "srd24:class:monk:tool",
+          "name": "Tool Proficiency",
+          "count": 1,
+          "from": {
+            "kind": "tool",
+            "tags": [
+              "artisans-tools",
+              "musical-instrument"
+            ]
+          },
+          "text": "Choose one type of Artisan's Tools or Musical Instrument"
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "light"
+          ]
+        }
+      ]
+    },
+    "levels": {
+      "1": {
         "grants": [
           "srd24:monk:martial-arts",
           "srd24:monk:unarmored-defense"

@@ -104,59 +104,61 @@
         6
       ]
     },
-    "levels": {
-      "1": {
-        "choices": [
-          {
-            "id": "srd24:sorcerer:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:sorcerer:kit",
-                "srd24:sorcerer:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP"
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:sorcerer:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:sorcerer:kit",
+              "srd24:sorcerer:gold"
+            ]
           },
-          {
-            "id": "srd24:class:sorcerer:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:arcana",
-                "srd24:skill:deception",
-                "srd24:skill:insight",
-                "srd24:skill:intimidation",
-                "srd24:skill:persuasion",
-                "srd24:skill:religion"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.con.proficiency",
-            "target": "saves.con",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
+          "text": "*Choose A or B:* (A) Spear, 2 Daggers, Arcane Focus (crystal), Dungeoneer's Pack, and 28 GP; or (B) 50 GP"
+        },
+        {
+          "id": "srd24:class:sorcerer:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:arcana",
+              "srd24:skill:deception",
+              "srd24:skill:insight",
+              "srd24:skill:intimidation",
+              "srd24:skill:persuasion",
+              "srd24:skill:religion"
             ]
           }
-        ],
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.con.proficiency",
+          "target": "saves.con",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
+    "levels": {
+      "1": {
         "grants": [
           "srd24:sorcerer:spellcasting",
           "srd24:sorcerer:innate-sorcery"

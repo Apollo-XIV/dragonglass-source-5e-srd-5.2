@@ -24,16 +24,23 @@
       ],
       "text": "Strength 13"
     },
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "martial"
-      ],
-      "armor": [
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "martial"
+          ]
         }
       ]
     },
@@ -105,36 +112,78 @@
         4
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:barbarian:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:barbarian:kit",
+              "srd24:barbarian:gold"
+            ]
+          },
+          "text": "*Choose A or B:* (A) Greataxe, 4 Handaxes, Explorer's Pack, and 15 GP; or (B) 75 GP"
+        },
+        {
+          "id": "srd24:class:barbarian:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:animal-handling",
+              "srd24:skill:athletics",
+              "srd24:skill:intimidation",
+              "srd24:skill:nature",
+              "srd24:skill:perception",
+              "srd24:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.con.proficiency",
+          "target": "saves.con",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd24:barbarian:rage",
+          "srd24:barbarian:unarmored-defense",
+          "srd24:barbarian:weapon-mastery"
+        ],
         "choices": [
-          {
-            "id": "srd24:barbarian:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:barbarian:kit",
-                "srd24:barbarian:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Greataxe, 4 Handaxes, Explorer's Pack, and 15 GP; or (B) 75 GP"
-          },
-          {
-            "id": "srd24:class:barbarian:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:animal-handling",
-                "srd24:skill:athletics",
-                "srd24:skill:intimidation",
-                "srd24:skill:nature",
-                "srd24:skill:perception",
-                "srd24:skill:survival"
-              ]
-            }
-          },
           {
             "id": "srd24:class:barbarian:weapon-mastery-1",
             "name": "Weapon Mastery",
@@ -150,44 +199,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.con.proficiency",
-            "target": "saves.con",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
-          }
-        ],
-        "grants": [
-          "srd24:barbarian:rage",
-          "srd24:barbarian:unarmored-defense",
-          "srd24:barbarian:weapon-mastery"
         ]
       },
       "2": {

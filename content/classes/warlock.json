@@ -24,13 +24,15 @@
       ],
       "text": "Charisma 13"
     },
-    "x-multiclass-proficiencies": {
-      "armor": [
-        "light"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
         }
       ]
     },
@@ -188,37 +190,76 @@
         4
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:warlock:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:warlock:kit",
+              "srd24:warlock:gold"
+            ]
+          },
+          "text": "*Choose A or B:* (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; or (B) 100 GP"
+        },
+        {
+          "id": "srd24:class:warlock:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:arcana",
+              "srd24:skill:deception",
+              "srd24:skill:history",
+              "srd24:skill:intimidation",
+              "srd24:skill:investigation",
+              "srd24:skill:nature",
+              "srd24:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd24:warlock:eldritch-invocations",
+          "srd24:warlock:pact-magic",
+          "srd24:warlock:eldritch-invocation-options"
+        ],
         "choices": [
-          {
-            "id": "srd24:warlock:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:warlock:kit",
-                "srd24:warlock:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Leather Armor, Sickle, 2 Daggers, Arcane Focus (orb), Book (occult lore), Scholar's Pack, and 15 GP; or (B) 100 GP"
-          },
-          {
-            "id": "srd24:class:warlock:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:arcana",
-                "srd24:skill:deception",
-                "srd24:skill:history",
-                "srd24:skill:intimidation",
-                "srd24:skill:investigation",
-                "srd24:skill:nature",
-                "srd24:skill:religion"
-              ]
-            }
-          },
           {
             "id": "srd24:class:warlock:eldritch-invocations-1",
             "name": "Eldritch Invocations",
@@ -230,41 +271,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
-            ]
-          }
-        ],
-        "grants": [
-          "srd24:warlock:eldritch-invocations",
-          "srd24:warlock:pact-magic",
-          "srd24:warlock:eldritch-invocation-options"
         ]
       },
       "2": {

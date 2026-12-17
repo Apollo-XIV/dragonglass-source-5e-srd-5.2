@@ -101,60 +101,62 @@
         44
       ]
     },
-    "levels": {
-      "1": {
-        "choices": [
-          {
-            "id": "srd24:wizard:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:wizard:kit",
-                "srd24:wizard:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) 2 Daggers, Arcane Focus (Quarterstaff), Robe, Spellbook, Scholar's Pack, and 5 GP; or (B) 55 GP"
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:wizard:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:wizard:kit",
+              "srd24:wizard:gold"
+            ]
           },
-          {
-            "id": "srd24:class:wizard:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:arcana",
-                "srd24:skill:history",
-                "srd24:skill:insight",
-                "srd24:skill:investigation",
-                "srd24:skill:medicine",
-                "srd24:skill:nature",
-                "srd24:skill:religion"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.int.proficiency",
-            "target": "saves.int",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
+          "text": "*Choose A or B:* (A) 2 Daggers, Arcane Focus (Quarterstaff), Robe, Spellbook, Scholar's Pack, and 5 GP; or (B) 55 GP"
+        },
+        {
+          "id": "srd24:class:wizard:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:arcana",
+              "srd24:skill:history",
+              "srd24:skill:insight",
+              "srd24:skill:investigation",
+              "srd24:skill:medicine",
+              "srd24:skill:nature",
+              "srd24:skill:religion"
             ]
           }
-        ],
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.int.proficiency",
+          "target": "saves.int",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
+    "levels": {
+      "1": {
         "grants": [
           "srd24:wizard:spellcasting",
           "srd24:wizard:ritual-adept",

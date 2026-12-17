@@ -30,20 +30,25 @@
       ],
       "text": "Strength 13 or Dexterity 13"
     },
-    "x-multiclass-proficiencies": {
-      "weapons": [
-        "martial"
-      ],
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "martial"
+          ]
         }
       ]
     },
@@ -93,40 +98,83 @@
         6
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:fighter:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:fighter:kit-a",
+              "srd24:fighter:kit-b",
+              "srd24:fighter:gold"
+            ]
+          },
+          "text": "*Choose A, B, or C:* (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP; or (C) 155 GP"
+        },
+        {
+          "id": "srd24:class:fighter:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:acrobatics",
+              "srd24:skill:animal-handling",
+              "srd24:skill:athletics",
+              "srd24:skill:history",
+              "srd24:skill:insight",
+              "srd24:skill:intimidation",
+              "srd24:skill:persuasion",
+              "srd24:skill:perception",
+              "srd24:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.con.proficiency",
+          "target": "saves.con",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "heavy",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd24:fighter:fighting-style",
+          "srd24:fighter:second-wind",
+          "srd24:fighter:weapon-mastery"
+        ],
         "choices": [
-          {
-            "id": "srd24:fighter:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:fighter:kit-a",
-                "srd24:fighter:kit-b",
-                "srd24:fighter:gold"
-              ]
-            },
-            "text": "*Choose A, B, or C:* (A) Chain Mail, Greatsword, Flail, 8 Javelins, Dungeoneer's Pack, and 4 GP; (B) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Dungeoneer's Pack, and 11 GP; or (C) 155 GP"
-          },
-          {
-            "id": "srd24:class:fighter:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:acrobatics",
-                "srd24:skill:animal-handling",
-                "srd24:skill:athletics",
-                "srd24:skill:history",
-                "srd24:skill:insight",
-                "srd24:skill:intimidation",
-                "srd24:skill:persuasion",
-                "srd24:skill:perception",
-                "srd24:skill:survival"
-              ]
-            }
-          },
           {
             "id": "srd24:class:fighter:weapon-mastery-1",
             "name": "Weapon Mastery",
@@ -150,45 +198,6 @@
               ]
             }
           }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.con.proficiency",
-            "target": "saves.con",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "heavy",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
-          }
-        ],
-        "grants": [
-          "srd24:fighter:fighting-style",
-          "srd24:fighter:second-wind",
-          "srd24:fighter:weapon-mastery"
         ]
       },
       "2": {

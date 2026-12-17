@@ -30,37 +30,44 @@
       ],
       "text": "Dexterity 13 and Wisdom 13"
     },
-    "x-multiclass-proficiencies": {
-      "skills": [
+    "multiclass": {
+      "choices": [
         {
-          "choose": {
-            "from": [
-              "animal handling",
-              "athletics",
-              "insight",
-              "investigation",
-              "nature",
-              "perception",
-              "stealth",
-              "survival"
-            ],
-            "count": 1
+          "id": "srd24:class:ranger:multiclass:skill",
+          "name": "Skill Proficiency",
+          "count": 1,
+          "from": {
+            "ids": [
+              "srd24:skill:animal-handling",
+              "srd24:skill:athletics",
+              "srd24:skill:insight",
+              "srd24:skill:investigation",
+              "srd24:skill:nature",
+              "srd24:skill:perception",
+              "srd24:skill:stealth",
+              "srd24:skill:survival"
+            ]
           }
         }
       ],
-      "weapons": [
-        "martial"
-      ],
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "martial"
+          ]
         }
       ]
     },
@@ -120,38 +127,81 @@
         15
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:ranger:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:ranger:kit",
+              "srd24:ranger:gold"
+            ]
+          },
+          "text": "*Choose A or B:* (A) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Druidic Focus (sprig of mistletoe), Explorer's Pack, and 7 GP; or (B) 150 GP"
+        },
+        {
+          "id": "srd24:class:ranger:skill",
+          "name": "Skill Proficiency",
+          "count": 3,
+          "from": {
+            "ids": [
+              "srd24:skill:animal-handling",
+              "srd24:skill:athletics",
+              "srd24:skill:insight",
+              "srd24:skill:investigation",
+              "srd24:skill:nature",
+              "srd24:skill:perception",
+              "srd24:skill:stealth",
+              "srd24:skill:survival"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.str.proficiency",
+          "target": "saves.str",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "martial"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd24:spell:hunters-mark",
+          "srd24:ranger:spellcasting",
+          "srd24:ranger:favored-enemy",
+          "srd24:ranger:weapon-mastery"
+        ],
         "choices": [
-          {
-            "id": "srd24:ranger:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:ranger:kit",
-                "srd24:ranger:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Studded Leather Armor, Scimitar, Shortsword, Longbow, 20 Arrows, Quiver, Druidic Focus (sprig of mistletoe), Explorer's Pack, and 7 GP; or (B) 150 GP"
-          },
-          {
-            "id": "srd24:class:ranger:skill",
-            "name": "Skill Proficiency",
-            "count": 3,
-            "from": {
-              "ids": [
-                "srd24:skill:animal-handling",
-                "srd24:skill:athletics",
-                "srd24:skill:insight",
-                "srd24:skill:investigation",
-                "srd24:skill:nature",
-                "srd24:skill:perception",
-                "srd24:skill:stealth",
-                "srd24:skill:survival"
-              ]
-            }
-          },
           {
             "id": "srd24:class:ranger:weapon-mastery-1",
             "name": "Weapon Mastery",
@@ -163,45 +213,6 @@
                 "martial-weapon"
               ]
             }
-          }
-        ],
-        "grants": [
-          "srd24:spell:hunters-mark",
-          "srd24:ranger:spellcasting",
-          "srd24:ranger:favored-enemy",
-          "srd24:ranger:weapon-mastery"
-        ],
-        "modifiers": [
-          {
-            "key": "saves.str.proficiency",
-            "target": "saves.str",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "martial"
-            ]
           }
         ]
       },

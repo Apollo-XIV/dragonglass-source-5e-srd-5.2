@@ -24,40 +24,39 @@
       ],
       "text": "Dexterity 13"
     },
-    "x-multiclass-proficiencies": {
-      "skills": [
+    "multiclass": {
+      "grants": [
+        "srd24:tool:thieves-tools"
+      ],
+      "choices": [
         {
-          "choose": {
-            "from": [
-              "acrobatics",
-              "athletics",
-              "deception",
-              "insight",
-              "intimidation",
-              "investigation",
-              "perception",
-              "persuasion",
-              "sleight of hand",
-              "stealth"
-            ],
-            "count": 1
+          "id": "srd24:class:rogue:multiclass:skill",
+          "name": "Skill Proficiency",
+          "count": 1,
+          "from": {
+            "ids": [
+              "srd24:skill:acrobatics",
+              "srd24:skill:athletics",
+              "srd24:skill:deception",
+              "srd24:skill:insight",
+              "srd24:skill:intimidation",
+              "srd24:skill:investigation",
+              "srd24:skill:perception",
+              "srd24:skill:persuasion",
+              "srd24:skill:sleight-of-hand",
+              "srd24:skill:stealth"
+            ]
           }
         }
       ],
-      "tools": [
-        "{@item Thieves' Tools|XPHB}"
-      ],
-      "toolProficiencies": [
+      "modifiers": [
         {
-          "thieves' tools": true
-        }
-      ],
-      "armor": [
-        "light"
-      ],
-      "armorProficiencies": [
-        {
-          "light": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
         }
       ]
     },
@@ -85,40 +84,85 @@
         "10d6"
       ]
     },
+    "firstClass": {
+      "grants": [
+        "srd24:tool:thieves-tools"
+      ],
+      "choices": [
+        {
+          "id": "srd24:rogue:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:rogue:kit",
+              "srd24:rogue:gold"
+            ]
+          },
+          "text": "*Choose A or B:* (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves' Tools, Burglar's Pack, and 8 GP; or (B) 100 GP"
+        },
+        {
+          "id": "srd24:class:rogue:skill",
+          "name": "Skill Proficiency",
+          "count": 4,
+          "from": {
+            "ids": [
+              "srd24:skill:acrobatics",
+              "srd24:skill:athletics",
+              "srd24:skill:deception",
+              "srd24:skill:insight",
+              "srd24:skill:intimidation",
+              "srd24:skill:investigation",
+              "srd24:skill:perception",
+              "srd24:skill:persuasion",
+              "srd24:skill:sleight-of-hand",
+              "srd24:skill:stealth"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.int.proficiency",
+          "target": "saves.int",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple",
+            "light",
+            "finesse"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
+        "grants": [
+          "srd24:rogue:expertise",
+          "srd24:rogue:sneak-attack",
+          "srd24:rogue:thieves-cant",
+          "srd24:rogue:weapon-mastery"
+        ],
         "choices": [
-          {
-            "id": "srd24:rogue:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:rogue:kit",
-                "srd24:rogue:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Leather Armor, 2 Daggers, Shortsword, Shortbow, 20 Arrows, Quiver, Thieves' Tools, Burglar's Pack, and 8 GP; or (B) 100 GP"
-          },
-          {
-            "id": "srd24:class:rogue:skill",
-            "name": "Skill Proficiency",
-            "count": 4,
-            "from": {
-              "ids": [
-                "srd24:skill:acrobatics",
-                "srd24:skill:athletics",
-                "srd24:skill:deception",
-                "srd24:skill:insight",
-                "srd24:skill:intimidation",
-                "srd24:skill:investigation",
-                "srd24:skill:perception",
-                "srd24:skill:persuasion",
-                "srd24:skill:sleight-of-hand",
-                "srd24:skill:stealth"
-              ]
-            }
-          },
           {
             "id": "srd24:class:rogue:weapon-mastery-1",
             "name": "Weapon Mastery",
@@ -141,45 +185,6 @@
                 "expertise-skill"
               ]
             }
-          }
-        ],
-        "grants": [
-          "srd24:tool:thieves-tools",
-          "srd24:rogue:expertise",
-          "srd24:rogue:sneak-attack",
-          "srd24:rogue:thieves-cant",
-          "srd24:rogue:weapon-mastery"
-        ],
-        "modifiers": [
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.int.proficiency",
-            "target": "saves.int",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple",
-              "light",
-              "finesse"
-            ]
           }
         ]
       },

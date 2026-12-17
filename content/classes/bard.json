@@ -24,48 +24,56 @@
       ],
       "text": "Charisma 13"
     },
-    "x-multiclass-proficiencies": {
-      "skills": [
+    "multiclass": {
+      "choices": [
         {
-          "choose": {
-            "from": [
-              "athletics",
-              "acrobatics",
-              "sleight of hand",
-              "stealth",
-              "arcana",
-              "history",
-              "investigation",
-              "nature",
-              "religion",
-              "animal handling",
-              "insight",
-              "medicine",
-              "perception",
-              "survival",
-              "deception",
-              "intimidation",
-              "performance",
-              "persuasion"
-            ],
-            "count": 1
+          "id": "srd24:class:bard:multiclass:skill",
+          "name": "Skill Proficiency",
+          "count": 1,
+          "from": {
+            "ids": [
+              "srd24:skill:athletics",
+              "srd24:skill:acrobatics",
+              "srd24:skill:sleight-of-hand",
+              "srd24:skill:stealth",
+              "srd24:skill:arcana",
+              "srd24:skill:history",
+              "srd24:skill:investigation",
+              "srd24:skill:nature",
+              "srd24:skill:religion",
+              "srd24:skill:animal-handling",
+              "srd24:skill:insight",
+              "srd24:skill:medicine",
+              "srd24:skill:perception",
+              "srd24:skill:survival",
+              "srd24:skill:deception",
+              "srd24:skill:intimidation",
+              "srd24:skill:performance",
+              "srd24:skill:persuasion"
+            ]
           }
+        },
+        {
+          "id": "srd24:class:bard:multiclass:tool",
+          "name": "Tool Proficiency",
+          "count": 1,
+          "from": {
+            "kind": "tool",
+            "tags": [
+              "musical-instrument"
+            ]
+          },
+          "text": "Choose one Musical Instrument"
         }
       ],
-      "tools": [
-        "Choose one {@item Musical Instrument|XPHB}"
-      ],
-      "toolProficiencies": [
+      "modifiers": [
         {
-          "anyMusicalInstrument": 1
-        }
-      ],
-      "armor": [
-        "light"
-      ],
-      "armorProficiencies": [
-        {
-          "light": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
         }
       ]
     },
@@ -149,72 +157,74 @@
         4
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:bard:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:bard:kit",
+              "srd24:bard:gold"
+            ]
+          },
+          "text": "*Choose A or B:* (A) Leather Armor, 2 Dagger, Musical Instrument of your choice, Entertainer's Pack, 19 GP; or (B) 90 GP"
+        },
+        {
+          "id": "srd24:class:bard:skill",
+          "name": "Skill Proficiency",
+          "count": 3,
+          "from": {
+            "kind": "skill"
+          }
+        },
+        {
+          "id": "srd24:class:bard:tool",
+          "name": "Tool Proficiency",
+          "count": 3,
+          "from": {
+            "kind": "tool",
+            "tags": [
+              "musical-instrument"
+            ]
+          },
+          "text": "Choose three Musical Instruments"
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.dex.proficiency",
+          "target": "saves.dex",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd24:bard:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:bard:kit",
-                "srd24:bard:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Leather Armor, 2 Dagger, Musical Instrument of your choice, Entertainer's Pack, 19 GP; or (B) 90 GP"
-          },
-          {
-            "id": "srd24:class:bard:skill",
-            "name": "Skill Proficiency",
-            "count": 3,
-            "from": {
-              "kind": "skill"
-            }
-          },
-          {
-            "id": "srd24:class:bard:tool",
-            "name": "Tool Proficiency",
-            "count": 3,
-            "from": {
-              "kind": "tool",
-              "tags": [
-                "musical-instrument"
-              ]
-            },
-            "text": "Choose three Musical Instruments"
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.dex.proficiency",
-            "target": "saves.dex",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
-            ]
-          }
-        ],
         "grants": [
           "srd24:bard:bardic-inspiration",
           "srd24:bard:spellcasting"

@@ -24,17 +24,17 @@
       ],
       "text": "Wisdom 13"
     },
-    "x-multiclass-proficiencies": {
-      "armor": [
-        "light",
-        "medium",
-        "shield"
-      ],
-      "armorProficiencies": [
+    "multiclass": {
+      "modifiers": [
         {
-          "light": true,
-          "medium": true,
-          "shield": true
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
         }
       ]
     },
@@ -117,68 +117,70 @@
         5
       ]
     },
+    "firstClass": {
+      "choices": [
+        {
+          "id": "srd24:cleric:starting-equipment",
+          "count": 1,
+          "from": {
+            "kind": "equipment-option",
+            "ids": [
+              "srd24:cleric:kit",
+              "srd24:cleric:gold"
+            ]
+          },
+          "text": "*Choose A or B:* (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest's Pack, 7 GP; or (B) 110 GP"
+        },
+        {
+          "id": "srd24:class:cleric:skill",
+          "name": "Skill Proficiency",
+          "count": 2,
+          "from": {
+            "ids": [
+              "srd24:skill:history",
+              "srd24:skill:insight",
+              "srd24:skill:medicine",
+              "srd24:skill:persuasion",
+              "srd24:skill:religion"
+            ]
+          }
+        }
+      ],
+      "modifiers": [
+        {
+          "key": "saves.wis.proficiency",
+          "target": "saves.wis",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "saves.cha.proficiency",
+          "target": "saves.cha",
+          "op": "proficiency",
+          "value": "proficient"
+        },
+        {
+          "key": "proficiencies.armor.include",
+          "target": "proficiencies.armor",
+          "op": "include",
+          "value": [
+            "light",
+            "medium",
+            "shield"
+          ]
+        },
+        {
+          "key": "proficiencies.weapon.include",
+          "target": "proficiencies.weapon",
+          "op": "include",
+          "value": [
+            "simple"
+          ]
+        }
+      ]
+    },
     "levels": {
       "1": {
-        "choices": [
-          {
-            "id": "srd24:cleric:starting-equipment",
-            "count": 1,
-            "from": {
-              "kind": "equipment-option",
-              "ids": [
-                "srd24:cleric:kit",
-                "srd24:cleric:gold"
-              ]
-            },
-            "text": "*Choose A or B:* (A) Chain Shirt, Shield, Mace, Holy Symbol, Priest's Pack, 7 GP; or (B) 110 GP"
-          },
-          {
-            "id": "srd24:class:cleric:skill",
-            "name": "Skill Proficiency",
-            "count": 2,
-            "from": {
-              "ids": [
-                "srd24:skill:history",
-                "srd24:skill:insight",
-                "srd24:skill:medicine",
-                "srd24:skill:persuasion",
-                "srd24:skill:religion"
-              ]
-            }
-          }
-        ],
-        "modifiers": [
-          {
-            "key": "saves.wis.proficiency",
-            "target": "saves.wis",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "saves.cha.proficiency",
-            "target": "saves.cha",
-            "op": "proficiency",
-            "value": "proficient"
-          },
-          {
-            "key": "proficiencies.armor.include",
-            "target": "proficiencies.armor",
-            "op": "include",
-            "value": [
-              "light",
-              "medium",
-              "shield"
-            ]
-          },
-          {
-            "key": "proficiencies.weapon.include",
-            "target": "proficiencies.weapon",
-            "op": "include",
-            "value": [
-              "simple"
-            ]
-          }
-        ],
         "grants": [
           "srd24:cleric:spellcasting",
           "srd24:cleric:divine-order"

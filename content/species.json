@@ -1410,10 +1410,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "wizard-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       },
       {

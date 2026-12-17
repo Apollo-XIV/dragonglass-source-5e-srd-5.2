@@ -34,9 +34,9 @@
                 "druid-spell",
                 "wizard-spell"
               ],
-              "allTags": [
-                "spell-level-max:3"
-              ]
+              "spellLevel": {
+                "max": 3
+              }
             }
           }
         ]

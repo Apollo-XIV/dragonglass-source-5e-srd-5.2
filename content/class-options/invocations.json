@@ -584,9 +584,7 @@
         "count": 3,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0"
-          ]
+          "spellLevel": 0
         }
       },
       {
@@ -596,9 +594,9 @@
         "from": {
           "kind": "spell",
           "allTags": [
-            "spell-level:1",
             "ritual"
-          ]
+          ],
+          "spellLevel": 1
         }
       }
     ]

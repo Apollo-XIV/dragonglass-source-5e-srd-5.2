@@ -540,10 +540,10 @@
         "count": 2,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "cleric-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       },
       {
@@ -565,10 +565,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:1",
+          "tags": [
             "cleric-spell"
-          ]
+          ],
+          "spellLevel": 1
         }
       }
     ],
@@ -617,10 +617,10 @@
         "count": 2,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       },
       {
@@ -642,10 +642,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:1",
+          "tags": [
             "druid-spell"
-          ]
+          ],
+          "spellLevel": 1
         }
       }
     ],
@@ -694,10 +694,10 @@
         "count": 2,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:0",
+          "tags": [
             "wizard-spell"
-          ]
+          ],
+          "spellLevel": 0
         }
       },
       {
@@ -719,10 +719,10 @@
         "count": 1,
         "from": {
           "kind": "spell",
-          "allTags": [
-            "spell-level:1",
+          "tags": [
             "wizard-spell"
-          ]
+          ],
+          "spellLevel": 1
         }
       }
     ],

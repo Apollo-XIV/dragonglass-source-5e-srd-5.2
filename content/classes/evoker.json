@@ -24,10 +24,14 @@
             "count": 2,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:2",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 2
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -43,10 +47,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:3",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 3
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -67,10 +75,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:4",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 4
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -86,10 +98,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:5",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 5
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -110,10 +126,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:6",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 6
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -129,10 +149,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:7",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 7
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -153,10 +177,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:8",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 8
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
@@ -172,10 +200,14 @@
             "count": 1,
             "from": {
               "kind": "spell",
-              "allTags": [
-                "spell-level-max:9",
-                "wizard-spell",
-                "school:evocation"
+              "tags": [
+                "wizard-spell"
+              ],
+              "spellLevel": {
+                "max": 9
+              },
+              "school": [
+                "evocation"
               ]
             },
             "mode": "learned",
